@@ -17,3 +17,7 @@ Tijdens de handmatige test ben ik begonnen met het tabben door de site, dit ging
 Aan de blauwe border kan je zien dat de focus op dat element van toepassing is, doormiddel van enter kan je het selecteren.
 
 
+***
+
+
+## Na afloop van sprint twee hebben wij veel nieuwe backlog items gekregen, eigenlijk zijn het verbeteringen die wij kunnen doorvoeren op onze website. Het doel is om onze eigen website ook toegankelijk te maken.

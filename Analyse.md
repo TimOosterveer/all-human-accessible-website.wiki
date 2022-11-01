@@ -19,4 +19,4 @@ Aan de blauwe border kan je zien dat de focus op dat element van toepassing is, 
 
 ***
 
-Na afloop van sprint twee hebben wij veel nieuwe backlog items gekregen, eigenlijk zijn het verbeteringen die wij kunnen doorvoeren op onze website. Het doel is om onze eigen website ook toegankelijk te maken.
+Na afloop van sprint twee hebben wij veel nieuwe backlog items gekregen, eigenlijk zijn het verbeteringen die wij kunnen doorvoeren op onze website. Het doel is ook om onze eigen website toegankelijker te maken.

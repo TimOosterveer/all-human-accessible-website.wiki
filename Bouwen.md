@@ -25,7 +25,13 @@ crossorigin="anonymous"
 
 ### Dark mode
 
-Op mijn pagina kan je switchen van een lichte pagina naar een donkere pagina. Dit is gedaan met html, css en js. 
+Op mijn pagina kan je switchen van een lichte pagina naar een donkere pagina. Dit is gedaan met html, css en js. Omdat ik nog niet veel van javascript af weet heb ik gebruikt gemaakt van een website die dit uitlegt. De code is hetzelfde maar ik heb wel zelf het getypt om zo toch te begrijpen wat er gebeurd. 
+
+https://dev.to/ananyaneogi/create-a-dark-light-mode-switch-with-css-variables-34l8
+
+
+***
+
 
 ```js
 const toggleSwitch = document.querySelector('.theme-switch input[type="checkbox"]');

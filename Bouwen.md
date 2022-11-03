@@ -22,3 +22,35 @@ crossorigin="anonymous"
 <i class="fa-solid fa-circle-arrow-up fa-4x"></i>
 </a>
 ```
+
+### Dark mode
+
+Op mijn pagina kan je switchen van een lichte pagina naar een donkere pagina. Dit is gedaan met html, css en js. 
+
+```js
+const toggleSwitch = document.querySelector('.theme-switch input[type="checkbox"]');
+const currentTheme = localStorage.getItem("theme");
+
+if (currentTheme) {
+  document.documentElement.setAttribute("data-theme", currentTheme);
+
+  if (currentTheme === "dark") {
+    toggleSwitch.checked = true;
+  }
+}
+
+function switchTheme(e) {
+  if (e.target.checked) {
+    document.documentElement.setAttribute("data-theme", "dark");
+    localStorage.setItem("theme", "dark");
+  } else {
+    document.documentElement.setAttribute("data-theme", "light");
+    localStorage.setItem("theme", "light");
+  }
+}
+
+toggleSwitch.addEventListener("change", switchTheme, false);
+
+
+```
+
